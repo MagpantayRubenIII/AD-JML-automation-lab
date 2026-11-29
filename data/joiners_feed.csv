@@ -1,0 +1,16 @@
+﻿Action,FirstName,LastName,SamAccountName,Department,Title,Enabled
+Joiner,Jane,Doe,jdoe,IT,Help Desk Tech,True
+Joiner,Alex,Reyes,areyes,Operations,Operations Analyst,True
+Joiner,Sam,Cruz,scruz,HR,HR Coordinator,True
+Joiner,Liam,Santos,lsantos,IT,Systems Administrator,True
+Joiner,Mia,Mendoza,mmendoza,HR,HR Specialist,True
+Joiner,Noah,Ramos,nramos,Operations,Logistics Coordinator,True
+Joiner,Chloe,Bautista,cbautista,IT,Network Technician,True
+Joiner,Ethan,Aquino,eaquino,Operations,Inventory Specialist,True
+Joiner,Sofia,Castillo,scastillo,HR,Talent Acquisition Specialist,True
+Joiner,Lucas,Villanueva,lvillanueva,IT,IAM Analyst,True
+Joiner,Hannah,Navarro,hnavarro,Operations,Shift Supervisor,True
+Joiner,Owen,Salazar,osalazar,HR,Payroll Specialist,True
+Joiner,Zoe,Mercado,zmercado,IT,SOC Analyst,True
+Joiner,Caleb,Delgado,cdelgado,Operations,Process Analyst,True
+Joiner,Aria,Ocampo,aocampo,HR,People Operations Partner,True
