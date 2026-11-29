@@ -14,10 +14,11 @@ This lab demonstrates automated identity lifecycle management in Active Director
 ```text
 AD-JML-automation-lab/
 ├── README.md
-├── scripts/
-│   ├── Invoke-JML.ps1
+├── data/
 │   ├── joiners_feed.csv
 │   └── movers_leavers_feed.csv
+├── scripts/
+│   ├── Invoke-JML.ps1
 └── screenshots/
     ├── 01-baseline-users.png
     ├── 02-ou-and-groups.png
