@@ -27,7 +27,7 @@ AD-JML-automation-lab/
     └── 04-jml-verification.png
 ```
 
-> **Note on CSV Filenames:** `Invoke-JML.ps1` defaults to reading `C:\JML\hr_feed.csv`. In this repository, the two test stages are preserved separately as `scripts/joiners_feed.csv` (Batch 1) and `scripts/movers_leavers_feed.csv` (Batch 2). To reproduce the lab runs, copy either sample file to `C:\JML\hr_feed.csv` or pass `-CsvPath` directly (e.g., `.\Invoke-JML.ps1 -CsvPath ".\joiners_feed.csv"`).
+> **Note on CSV Filenames:** `Invoke-JML.ps1` defaults to reading `C:\JML\hr_feed.csv`. In this repository, the two test stages are preserved separately as `data/joiners_feed.csv` (Batch 1) and `data/movers_leavers_feed.csv` (Batch 2). To reproduce the lab runs, copy either sample file to `C:\JML\hr_feed.csv` or pass `-CsvPath` directly (e.g., `.\Invoke-JML.ps1 -CsvPath ".\joiners_feed.csv"`).
 
 ---
 
@@ -58,7 +58,7 @@ AD-JML-automation-lab/
 4. Confirm the `_Corp` OU hierarchy (`Departments\IT`, `Departments\Operations`, `Departments\HR`, `Disabled Users`, `Groups`) and `SG_*_Users` groups exist, then capture `02-ou-and-groups.png`.
 
 ### Step 2: Run the Batch Joiner Feed (`03a-joiner-batch-run.png`)
-1. Copy `scripts/joiners_feed.csv` to `C:\JML\hr_feed.csv` (or write the 15-user `Joiner` dataset directly):
+1. Copy `data/joiners_feed.csv` to `C:\JML\hr_feed.csv` (or write the 15-user `Joiner` dataset directly):
    ```powershell
    @'
    Action,FirstName,LastName,SamAccountName,Department,Title,Enabled
@@ -83,11 +83,11 @@ AD-JML-automation-lab/
    ```powershell
    C:\JML\Invoke-JML.ps1
    ```
-   *(Alternatively, run directly against the repo file: `.\scripts\Invoke-JML.ps1 -CsvPath ".\scripts\joiners_feed.csv"`)*
+   *(Alternatively, run directly against the repo file: `.\scripts\Invoke-JML.ps1 -CsvPath ".\data\joiners_feed.csv"`)*
 3. Capture the `[JOINER]` execution output as `03a-joiner-batch-run.png`.
 
 ### Step 3: Run the Mover & Leaver Feed (`03b-mover-leaver-run.png`)
-1. Copy `scripts/movers_leavers_feed.csv` to `C:\JML\hr_feed.csv` (or overwrite with the `Mover` and `Leaver` rows targeting existing accounts):
+1. Copy `data/movers_leavers_feed.csv` to `C:\JML\hr_feed.csv` (or overwrite with the `Mover` and `Leaver` rows targeting existing accounts):
    ```powershell
    @'
    Action,FirstName,LastName,SamAccountName,Department,Title,Enabled
@@ -102,7 +102,7 @@ AD-JML-automation-lab/
    ```powershell
    C:\JML\Invoke-JML.ps1
    ```
-   *(Alternatively, run directly against the repo file: `.\scripts\Invoke-JML.ps1 -CsvPath ".\scripts\movers_leavers_feed.csv"`)*
+   *(Alternatively, run directly against the repo file: `.\scripts\Invoke-JML.ps1 -CsvPath ".\data\movers_leavers_feed.csv"`)*
 3. Capture the `[MOVER]` and `[LEAVER]` execution output as `03b-mover-leaver-run.png`.
 
 ### Step 4: Verify Final Active Directory State (`04-jml-verification.png`)
