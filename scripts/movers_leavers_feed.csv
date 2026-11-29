@@ -1,6 +1,0 @@
-﻿Action,FirstName,LastName,SamAccountName,Department,Title,Enabled
-Mover,Jane,Doe,jdoe,HR,HR Specialist,True
-Mover,Mia,Mendoza,mmendoza,Operations,Operations Coordinator,True
-Mover,Noah,Ramos,nramos,IT,Systems Support Tech,True
-Leaver,Alex,Reyes,areyes,Operations,Operations Analyst,False
-Leaver,Chloe,Bautista,cbautista,IT,Network Technician,False
